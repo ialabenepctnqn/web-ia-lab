@@ -41,10 +41,9 @@ Sitio institucional de IA LAB — comunidad de innovación aplicada en inteligen
 
 ## 3. Componentes especiales
 
-### Chatbot (Neo) — planificado, aún no implementado
-- Asistente IA LAB previsto para el futuro. Mascota: **Neo**.
-- Archivos previstos: `css/chatbot.css`, `js/chatbot.js` (todavía no existen en el repo).
-- Idea: interfaz desacoplada del resto del sitio, preparada para integración RAG vía `sendMessage()`.
+### Chatbot
+- El chatbot del IA LAB es el **bot de ENE** (proyecto Chatbot ENE, repo aparte). No hay un chatbot propio en este sitio.
+- La idea anterior de un chatbot con la mascota «Neo» quedó **descartada** (26/11/2026): no usar el nombre ni la mascota.
 
 ### Eventos / Compartir
 - En `eventos.html` cada evento es un `<div class="event-card">`. Toda la lógica (filtros, modal de flyers, compartir) está **inline** en ese archivo: CSS en el `<style>` del `<head>` y JS al final del `<body>`.
